@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sisstudio.github.io/sitemap.xml
+Sitemap: https://sisstudio.github.io/Sis-studio-cat-logo-/sitemap.xml
